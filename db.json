@@ -1,0 +1,74 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Future of Fintech",
+      "category": [
+        "FINANCE",
+        "TECH"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services",
+      "date": "2026-01-11T09:12:45.120Z",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "content": "The financial technology sector is undergoing a massive transformation driven by artificial intelligence and blockchain technologies. AI is revolutionizing everything from customer service chatbots to sophisticated trading algorithms, while blockchain is providing unprecedented security and transparency in financial transactions. These technologies are not just buzzwords; they are fundamentally changing how we think about money, banking, and financial services. In this article, we'll explore the key trends shaping the future of fintech and what they mean for consumers and businesses alike."
+    },
+    {
+      "id": "2",
+      "title": "Building Scalable React Applications",
+      "category": [
+        "TECH",
+        "PROGRAMMING"
+      ],
+      "description": "Best practices for creating maintainable and performant React apps",
+      "date": "2026-01-10T14:30:22.456Z",
+      "coverImage": "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg",
+      "content": "As React applications grow in complexity, maintaining scalability becomes crucial. This article covers essential patterns and practices for building React applications that can scale effectively. We'll discuss component architecture, state management strategies, performance optimization techniques, and testing approaches that ensure your React apps remain maintainable as they evolve. Learn how to structure your projects, implement proper separation of concerns, and leverage modern React features like hooks and concurrent rendering to build applications that stand the test of time."
+    },
+    {
+      "id": "3",
+      "title": "The Rise of Remote Work",
+      "category": [
+        "BUSINESS",
+        "LIFESTYLE"
+      ],
+      "description": "How remote work is changing the modern workplace culture",
+      "date": "2026-01-09T11:45:33.789Z",
+      "coverImage": "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg",
+      "content": "Remote work has transformed from a niche perk to a mainstream work arrangement. The COVID-19 pandemic accelerated this shift, but the trend was already gaining momentum. Companies are now reimagining their workplace strategies, focusing on flexibility, digital collaboration tools, and employee well-being. This article explores the benefits and challenges of remote work, its impact on company culture, and what the future of work might look like. We'll also discuss best practices for managing remote teams and maintaining productivity in a distributed environment."
+    },
+    {
+      "id": "4",
+      "title": "Introduction to Machine Learning",
+      "category": [
+        "TECH",
+        "AI"
+      ],
+      "description": "A beginner's guide to understanding ML concepts and applications",
+      "date": "2026-01-08T16:20:15.234Z",
+      "coverImage": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg",
+      "content": "Machine Learning is no longer just a research topic; it's a practical tool being used across industries to solve real-world problems. This comprehensive introduction covers the fundamental concepts of ML, including supervised and unsupervised learning, neural networks, and deep learning. We'll explore common ML algorithms, their applications in fields like healthcare, finance, and technology, and provide guidance on how to get started with ML development. Whether you're a developer looking to add ML skills to your toolkit or a business leader wanting to understand the technology's potential, this article will give you the foundation you need."
+    },
+    {
+      "id": "5",
+      "title": "Sustainable Web Development",
+      "category": [
+        "TECH",
+        "ENVIRONMENT"
+      ],
+      "description": "Creating eco-friendly digital experiences and reducing carbon footprint",
+      "date": "2026-01-07T09:35:42.567Z",
+      "coverImage": "https://images.pexels.com/photos/3408744/pexels-photo-3408744.jpeg",
+      "content": "As our digital world expands, so does its environmental impact. Sustainable web development focuses on creating websites and applications that minimize energy consumption and reduce carbon emissions. This article explores practical strategies for building more sustainable digital products, including optimizing images, reducing JavaScript bundle sizes, implementing efficient caching strategies, and choosing green hosting providers. Learn how to measure your website's carbon footprint and implement changes that make a real difference for the environment while often improving performance and user experience."
+    },
+    {
+      "id": "7522",
+      "title": "Test Blog",
+      "category": [
+        "TEST"
+      ],
+      "description": "A test blog post",
+      "coverImage": "https://example.com/image.jpg",
+      "content": "This is test content for the blog post."
+    }
+  ]
+}
